@@ -1,8 +1,13 @@
 # 👋 Olá, eu sou o Melquisedeque (Melqui)
 
+<<<<<<< HEAD
 ## Meus Projetos
 
 Confira abaixo os destaques de desenvolvimento de sistemas, automação e análise de dados.
+=======
+## Minhas Habilidades
+Experiência com programação em C, Python, SQL e bancos de dados relacionais/NoSQL.
+>>>>>>> feature/secao-habilidades
 
 Estudante de **Bacharelado em Sistemas de Informação** na **UFCI (Campus Varginha)**, com foco em desenvolvimento de software e bancos de dados.
 
