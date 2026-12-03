@@ -2,6 +2,8 @@
 
 ## Meus Projetos
 
+Confira abaixo os destaques de desenvolvimento de sistemas, automação e análise de dados.
+
 Estudante de **Bacharelado em Sistemas de Informação** na **UFCI (Campus Varginha)**, com foco em desenvolvimento de software e bancos de dados.
 
 📌 **Navegação:** [Sobre Mim](./sobre.md) | [Contato](./contato.md)
